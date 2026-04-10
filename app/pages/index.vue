@@ -1,0 +1,7 @@
+<template>
+  <div class="h-full flex items-center justify-center">
+    <div class="text-3xl font-bold underline">
+      Home
+    </div>
+  </div>
+</template>
